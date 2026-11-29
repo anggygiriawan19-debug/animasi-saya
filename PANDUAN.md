@@ -78,3 +78,14 @@ relatif dari `public/`.
 - **Aturan monetisasi YouTube** (sejak Juli 2025) menolak konten "inauthentic": produksi massal
   yang berulang atau tiruan video orang lain. Pakai link viral untuk belajar struktur, lalu tulis
   naskah sendiri; jangan banjiri channel dengan variasi yang nyaris sama.
+
+## Skill YouTube untuk Claude
+
+Folder `.claude/skills/` berisi 11 skill dari
+[youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) (MIT, lisensi di
+`.claude/skills/LICENSE-youtube-agent-skill`). Otomatis aktif saat repo ini dibuka di Claude Code:
+`/yt-script`, `/yt-package`, `/yt-shorts`, `/yt-seo`, `/yt-viral`, `/yt-edit`, `/yt-retention`,
+`/yt-chapters`, `/yt-comment`, `/yt-plan`, `/yt-audit`.
+
+Isi profil suara sekali: salin `.claude/skills/voice.template.md` ke `~/.claude/youtube/voice.md`
+dan lengkapi (atau kirim 3 video Anda ke Claude dan minta dibuatkan).
