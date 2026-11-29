@@ -1,0 +1,45 @@
+{
+  "judul": "3 Kebiasaan Kecil yang Bikin Kamu Boros",
+  "sampul": "BUKAN GAJI",
+  "warnaAksen": "#F5C518",
+  "deskripsi": "Kamu boros bukan karena gaji kecil. Ini tiga kebiasaan kecil yang diam-diam menguras dompet, dan cara memperbaikinya minggu ini.",
+  "tagar": ["keuangan", "hemat", "tipsuang", "shorts"],
+  "adegan": [
+    {
+      "teks": "Kamu boros bukan karena gaji kecil.",
+      "judulLayar": "BUKAN GAJI",
+      "tokoh": { "ekspresi": "kaget" }
+    },
+    {
+      "teks": "Tapi karena tiga kebiasaan kecil ini.",
+      "tokoh": { "ekspresi": "biasa", "miring": -6 },
+      "transisi": "zoom"
+    },
+    {
+      "teks": "Satu. Jajan kecil yang tidak pernah kamu catat.",
+      "judulLayar": "1. JAJAN",
+      "latar": { "warna": "#5B1A1A", "warna2": "#1A0B0B" },
+      "tokoh": { "ekspresi": "merem", "miring": 8 },
+      "transisi": "geser"
+    },
+    {
+      "teks": "Dua. Langganan aplikasi yang sudah lupa kamu pakai.",
+      "judulLayar": "2. LANGGANAN",
+      "latar": { "warna": "#1A4D2E", "warna2": "#0B1A12" },
+      "tokoh": { "ekspresi": "biasa", "miring": -4 },
+      "transisi": "geser"
+    },
+    {
+      "teks": "Tiga. Belanja saat lapar atau capek.",
+      "judulLayar": "3. LAPAR",
+      "latar": { "warna": "#4A2A6B", "warna2": "#140B1F" },
+      "tokoh": { "ekspresi": "kaget" },
+      "transisi": "geser"
+    },
+    {
+      "teks": "Coba catat jajanmu tujuh hari. Hasilnya bakal bikin kaget.",
+      "tokoh": { "ekspresi": "senang" },
+      "transisi": "fade"
+    }
+  ]
+}
