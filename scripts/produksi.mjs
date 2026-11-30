@@ -26,10 +26,13 @@ if (files.length === 0) {
   process.exit(1);
 }
 
-const ada = (cmd) => spawnSync("sh", ["-c", `command -v ${cmd}`]).status === 0;
-const punyaEspeak = ada("espeak-ng");
+const WINDOWS = process.platform === "win32";
+const jalan = (cmd) => spawnSync(cmd, ["--version"], { stdio: "ignore" }).status === 0;
+// Di Windows, installer espeak-ng tidak selalu menambahkannya ke PATH.
+const ESPEAK = ["espeak-ng", "C:\\Program Files\\eSpeak NG\\espeak-ng.exe", "C:\\Program Files (x86)\\eSpeak NG\\espeak-ng.exe"].find(jalan);
+const punyaEspeak = Boolean(ESPEAK);
 if (!tanpaSuara && !punyaEspeak) {
-  console.log("! espeak-ng tidak ditemukan, video dibuat tanpa voice over (apt-get install espeak-ng).");
+  console.log("! espeak-ng tidak ditemukan, video dibuat tanpa voice over. Lihat PANDUAN.md bagian instalasi.");
 }
 
 const durasiAudio = (file) =>
@@ -60,7 +63,11 @@ const volumePerFrame = (file) => {
 
 const remotion = (args) => {
   const extra = existsSync(CHROMIUM) ? [`--browser-executable=${CHROMIUM}`] : [];
-  const r = spawnSync("npx", ["remotion", ...args, ...extra, "--log=error"], { cwd: AKAR, stdio: "inherit" });
+  const r = spawnSync("npx", ["remotion", ...args, ...extra, "--log=error"].map((a) => (WINDOWS ? `"${a}"` : a)), {
+    cwd: AKAR,
+    stdio: "inherit",
+    shell: WINDOWS, // npx di Windows adalah npx.cmd
+  });
   if (r.status !== 0) throw new Error(`remotion ${args[0]} gagal`);
 };
 
@@ -93,7 +100,7 @@ for (const file of files) {
     naskah.adegan.forEach((a, i) => {
       if (a.audio) return; // sudah ada rekaman sendiri
       const wav = join(folderSuara, `${String(i + 1).padStart(2, "0")}.wav`);
-      execFileSync("espeak-ng", ["-v", suara, "-s", "165", "-p", "45", "-w", wav, a.teks]);
+      execFileSync(ESPEAK, ["-v", suara, "-s", "165", "-p", "45", "-w", wav, a.teks]);
       a.audio = `generated/${nama}/${basename(wav)}`;
     });
   }

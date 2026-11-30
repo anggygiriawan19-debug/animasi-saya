@@ -27,8 +27,44 @@ npm run produksi -- konten/x.json --suara=id+f3              # suara espeak lain
 npm run dev                                                  # Remotion Studio (preview)
 ```
 
-Butuh: Node 20+, ffmpeg, `pip install yt-dlp`, dan untuk voice over gratis `espeak-ng`
-(`sudo apt install espeak-ng`, atau `brew install espeak-ng` di Mac).
+## Instalasi di komputer sendiri
+
+Butuh: Git, Node.js 20+, ffmpeg, Python 3 + yt-dlp, dan espeak-ng (voice over gratis).
+
+**Windows** (PowerShell):
+
+```powershell
+winget install Git.Git OpenJS.NodeJS.LTS Gyan.FFmpeg Python.Python.3.12
+pip install yt-dlp
+```
+
+espeak-ng: unduh installer `.msi` dari https://github.com/espeak-ng/espeak-ng/releases lalu pasang
+(folder bawaan `C:\Program Files\eSpeak NG` dikenali otomatis). Tutup dan buka lagi PowerShell
+setelah instalasi. Di Windows, jalankan skrip link viral dengan `python scripts/dari_link.py LINK`.
+
+**Mac** (pakai [Homebrew](https://brew.sh)):
+
+```bash
+brew install git node ffmpeg espeak-ng yt-dlp
+```
+
+**Linux (Ubuntu/Debian)**:
+
+```bash
+sudo apt install git nodejs npm ffmpeg espeak-ng python3-pip && pip install yt-dlp
+```
+
+Lalu ambil proyeknya dan buat video pertama:
+
+```bash
+git clone https://github.com/anggygiriawan19-debug/animasi-saya
+cd animasi-saya
+npm i
+npm run produksi -- konten/contoh.json
+```
+
+Render pertama mengunduh browser Chromium khusus Remotion (sekali saja, ~100 MB). Hasilnya ada di
+folder `out/contoh/` di dalam proyek: `video.mp4`, `sampul.png`, `posting.txt`.
 
 ## Format naskah (konten/*.json)
 
