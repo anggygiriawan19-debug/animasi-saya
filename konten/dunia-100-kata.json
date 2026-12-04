@@ -1,0 +1,63 @@
+{
+  "judul": "Di Dunia Ini, Semua Orang Cuma Boleh Bicara 100 Kata Sehari!",
+  "sampul": "100 KATA",
+  "warnaAksen": "#F5C518",
+  "deskripsi": "Di dunia ini, setiap orang cuma punya 100 kata sehari. Lewat satu kata, suaramu hilang sampai besok. Tapi Bimo punya rencana sendiri. Kalau kamu cuma punya 100 kata, untuk siapa kamu simpan?",
+  "tagar": ["diduniaini", "ceritapendek", "animasi", "shorts"],
+  "adegan": [
+    {
+      "teks": "Di dunia ini, kamu cuma boleh bicara seratus kata sehari.",
+      "judulLayar": "100 KATA / HARI",
+      "tokoh": { "ekspresi": "kaget" }
+    },
+    {
+      "teks": "Kata apa yang kamu simpan sampai malam?",
+      "tokoh": { "ekspresi": "biasa", "miring": -8 },
+      "transisi": "zoom"
+    },
+    {
+      "teks": "Lewat satu kata saja, suaramu hilang sampai besok.",
+      "judulLayar": "LEWAT = BISU",
+      "latar": { "warna": "#5B1A1A", "warna2": "#1A0B0B" },
+      "tokoh": { "ekspresi": "merem" },
+      "transisi": "geser"
+    },
+    {
+      "teks": "Jadi orang di sini jarang menyapa, jarang mengeluh.",
+      "latar": { "warna": "#2E3A4A", "warna2": "#0E131A" },
+      "tokoh": { "ekspresi": "biasa", "miring": 5 },
+      "transisi": "fade"
+    },
+    {
+      "teks": "Tapi Bimo beda. Setiap hari dia cuma bicara satu kata.",
+      "judulLayar": "BIMO: 1 KATA",
+      "tokoh": { "ekspresi": "biasa" },
+      "transisi": "geser"
+    },
+    {
+      "teks": "Teman-temannya bilang dia pelit kata.",
+      "latar": { "warna": "#2E3A4A", "warna2": "#0E131A" },
+      "tokoh": { "ekspresi": "merem", "miring": -6 },
+      "transisi": "fade"
+    },
+    {
+      "teks": "Ternyata Bimo menabung. Sembilan puluh sembilan kata, setiap hari, selama setahun.",
+      "judulLayar": "MENABUNG KATA",
+      "latar": { "warna": "#1A4D2E", "warna2": "#0B1A12" },
+      "tokoh": { "ekspresi": "senang" },
+      "transisi": "zoom"
+    },
+    {
+      "teks": "Hari ini dia pulang, duduk di depan ibunya, dan mulai bercerita.",
+      "latar": { "warna": "#6B4A1A", "warna2": "#1F140B" },
+      "tokoh": { "ekspresi": "senang", "miring": 4 },
+      "transisi": "fade"
+    },
+    {
+      "teks": "Kalau kamu cuma punya seratus kata, untuk siapa kamu simpan? Tulis di komentar.",
+      "judulLayar": "UNTUK SIAPA?",
+      "tokoh": { "ekspresi": "biasa", "miring": -4 },
+      "transisi": "zoom"
+    }
+  ]
+}
